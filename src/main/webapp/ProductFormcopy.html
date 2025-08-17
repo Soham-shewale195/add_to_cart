@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Product Entry</title>
+
+<!-- ProductFormcopy.html -->
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+    .product-form-wrapper {
+        display: flex;
+        justify-content: center;
+        padding: 1.5rem;
+    }
+
+    .product-form {
+        background: rgba(255, 255, 255, 0.8);
+        backdrop-filter: blur(10px);
+        padding: 2rem;
+        border-radius: 20px;
+        width: 100%;
+        max-width: 400px;
+        box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        font-family: 'Inter', sans-serif;
+    }
+
+    .product-form h2 {
+        text-align: center;
+        margin-bottom: 1.5rem;
+        color: #333;
+    }
+
+    .product-form label {
+        display: block;
+        font-weight: 600;
+        margin-bottom: 0.4rem;
+        margin-top: 1rem;
+        color: #333;
+    }
+
+    .product-form input[type="text"],
+    .product-form input[type="number"] {
+        width: 100%;
+        padding: 0.7rem 1rem;
+        border: 2px solid #ccc;
+        border-radius: 12px;
+        font-size: 0.95rem;
+        outline: none;
+        transition: 0.3s;
+    }
+
+    .product-form input:focus {
+        border-color: #7a8cff;
+        box-shadow: 0 0 0 3px rgba(122, 140, 255, 0.2);
+        background: #fff;
+    }
+
+    .product-form input[type="submit"] {
+        margin-top: 1.5rem;
+        width: 100%;
+        padding: 0.9rem;
+        font-size: 1rem;
+        font-weight: 600;
+        background: linear-gradient(135deg, #7a8cff, #8a64ff);
+        color: white;
+        border: none;
+        border-radius: 12px;
+        cursor: pointer;
+        transition: 0.3s;
+    }
+
+    .product-form input[type="submit"]:hover {
+        filter: brightness(1.08);
+    }
+</style>
+
+<div class="product-form-wrapper">
+    <form action="ProductFormcopy.jsp" method="post" class="product-form">
+        <h2>Add Product</h2>
+
+        <label for="name">Product Name</label>
+        <input id="name" type="text" name="txtname" required placeholder="Enter product name">
+
+        <label for="pid">Product ID</label>
+        <input id="pid" type="text" name="intID" required placeholder="Enter product ID">
+
+        <label for="price">Product Price</label>
+        <input id="price" type="number" name="floatprice" step="0.01" required placeholder="Enter price">
+
+        <label for="company">Product Company</label>
+        <input id="company" type="text" name="txtcompany" required placeholder="Enter company name">
+
+        <input type="submit" value="Insert Product">
+    </form>
+</div>
+
+</body>
+</html>

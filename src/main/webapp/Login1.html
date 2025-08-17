@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Premium Login</title>
+
+<!-- Google Font -->
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+<style>
+    /* --- RESET & BASE --- */
+    *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
+    html,body{height:100%;font-family:'Poppins',sans-serif;background:#dfe9f3;
+              background:linear-gradient(135deg,#dfe9f3 0%,#f5f7fa 50%,#e2ebf0 100%);}
+    a{text-decoration:none;color:inherit}
+
+    /* --- CENTER WRAPPER --- */
+    .wrapper{display:flex;justify-content:center;align-items:center;height:100%;padding:1rem;}
+
+    /* --- GLASS CARD --- */
+    .card{
+        width:100%;
+        max-width:370px;
+        background:rgba(255,255,255,0.65);
+        backdrop-filter:blur(15px);
+        border-radius:20px;
+        box-shadow:0 10px 25px rgba(0,0,0,.10);
+        padding:2.5rem 2rem;
+    }
+    .card h1{
+        font-size:1.8rem;
+        font-weight:600;
+        text-align:center;
+        margin-bottom:1.5rem;
+        color:#1f1f1f;
+    }
+
+    /* --- FORM --- */
+    .field{
+        margin-bottom:1.2rem;
+        position:relative;
+    }
+    label{
+        font-size:.9rem;
+        font-weight:500;
+        color:#333;
+    }
+    input[type="text"],
+    input[type="password"]{
+        width:100%;
+        margin-top:.4rem;
+        padding:.75rem 1rem;
+        font-size:.9rem;
+        border:2px solid #cfcfcf;
+        border-radius:12px;
+        outline:none;
+        transition:.25s;
+        background:rgba(255,255,255,.7);
+    }
+    input:focus{
+        border-color:#7aa4ff;
+        background:#fff;
+        box-shadow:0 0 0 3px rgba(122,164,255,.25);
+    }
+
+    /* --- BUTTON --- */
+    .btn{
+        width:100%;
+        padding:.9rem 1rem;
+        font-size:1rem;
+        font-weight:600;
+        color:#fff;
+        border:none;
+        border-radius:12px;
+        cursor:pointer;
+        background:linear-gradient(135deg,#6b7bff 0%,#8a5cff 100%);
+        transition:.3s;
+    }
+    .btn:hover{filter:brightness(1.08);}
+</style>
+</head>
+
+<body>
+<div class="wrapper">
+    <form class="card" action="Login1.jsp">
+        <h1>Login</h1>
+
+        <div class="field">
+            <label for="user">Username</label>
+            <input id="user" type="text" name="txtuser" placeholder="Enter username" required>
+        </div>
+
+        <div class="field">
+            <label for="pass">Password</label>
+            <input id="pass" type="password" name="txtpass" placeholder="Enter password" required>
+        </div>
+
+        <button type="submit" class="btn">Sign&nbsp;In</button>
+    </form>
+</div>
+</body>
+</html>
